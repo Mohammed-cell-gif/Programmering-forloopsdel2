@@ -1,0 +1,14 @@
+C:\GitHub\Programmering-forloopsdel2\bin\Debug\net9.0\Programmering-forloopsdel2.exe
+C:\GitHub\Programmering-forloopsdel2\bin\Debug\net9.0\Programmering-forloopsdel2.deps.json
+C:\GitHub\Programmering-forloopsdel2\bin\Debug\net9.0\Programmering-forloopsdel2.runtimeconfig.json
+C:\GitHub\Programmering-forloopsdel2\bin\Debug\net9.0\Programmering-forloopsdel2.dll
+C:\GitHub\Programmering-forloopsdel2\bin\Debug\net9.0\Programmering-forloopsdel2.pdb
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\Programmering-forloopsdel2.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\Programmering-forloopsdel2.AssemblyInfoInputs.cache
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\Programmering-forloopsdel2.AssemblyInfo.cs
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\Programmering-forloopsdel2.csproj.CoreCompileInputs.cache
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\Programmering-forloopsdel2.dll
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\refint\Programmering-forloopsdel2.dll
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\Programmering-forloopsdel2.pdb
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\Programmering-forloopsdel2.genruntimeconfig.cache
+C:\GitHub\Programmering-forloopsdel2\obj\Debug\net9.0\ref\Programmering-forloopsdel2.dll
